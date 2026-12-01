@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2679-sum-in-a-matrix](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2679-sum-in-a-matrix) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2788-split-strings-by-separator](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2788-split-strings-by-separator) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/viraj-9/LeetCode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3151-special-array-i](https://github.com/viraj-9/LeetCode-Solutions/tree/master/3151-special-array-i) |
 | [3467-transform-array-by-parity](https://github.com/viraj-9/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2404-most-frequent-even-element](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2418-sort-the-people) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3731-find-missing-elements](https://github.com/viraj-9/LeetCode-Solutions/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/viraj-9/LeetCode-Solutions/tree/master/0645-set-mismatch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/viraj-9/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/viraj-9/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2932-maximum-strong-pair-xor-i) |
 ## Recursion
 |  |
 | ------- |
@@ -479,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/viraj-9/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/viraj-9/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2932-maximum-strong-pair-xor-i) |
 ## Linked List
 |  |
 | ------- |
@@ -501,4 +505,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/viraj-9/LeetCode-Solutions/tree/master/0796-rotate-string) |
+## Trie
+|  |
+| ------- |
+| [2932-maximum-strong-pair-xor-i](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2932-maximum-strong-pair-xor-i) |
 <!---LeetCode Topics End-->
