@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2418-sort-the-people](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2418-sort-the-people) |
 | [2788-split-strings-by-separator](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2788-split-strings-by-separator) |
+| [2810-faulty-keyboard](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2810-faulty-keyboard) |
 | [3110-score-of-a-string](https://github.com/viraj-9/LeetCode-Solutions/tree/master/3110-score-of-a-string) |
 ## Counting
 |  |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2109-adding-spaces-to-a-string](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2109-adding-spaces-to-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2679-sum-in-a-matrix](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2679-sum-in-a-matrix) |
+| [2810-faulty-keyboard](https://github.com/viraj-9/LeetCode-Solutions/tree/master/2810-faulty-keyboard) |
 | [3360-stone-removal-game](https://github.com/viraj-9/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 ## Matrix
 |  |
